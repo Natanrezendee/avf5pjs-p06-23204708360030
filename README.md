@@ -183,7 +183,7 @@ Os testes ficam em `tests/test_risco.py` e cobrem a função `classificar_risco`
 
 | Descrição | Print |
 | :--- | :--- |
-| Configuração de segurança do agente (permissões de terminal) | ![Configuração de segurança](docs/prints 01-config-seguranca.png) |
+| Configuração de segurança do agente (permissões de terminal) | ![Configuração de segurança](docs/prints/01-config-seguranca.png) |
 | Comentário no Implementation Plan antes do Proceed | ![Comentário no plano](docs/prints/02-comentario-Implementation-plan.png) |
 | Aplicação funcionando: busca de cidades e previsão de 7 dias | ![Aplicação funcionando](docs/prints/03-teste-aplicacao.png) |
 | Fluxo de exceção: município inexistente | ![Município inexistente](docs/prints/04-teste-fluxo-de-excessao-municipio-inexistente.png) |
